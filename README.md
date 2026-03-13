@@ -1,2 +1,6 @@
 # .github
-GitHub のデフォルトテンプレート（PR・issue テンプレート等）を全リポジトリに共通適用するための設定リポジトリ。
+
+GitHub のデフォルト設定を全リポジトリに共通適用するためのリポジトリ。
+
+- `profile/README.md` — GitHub プロフィール表示
+- `.github/PULL_REQUEST_TEMPLATE.md` — PR テンプレート
